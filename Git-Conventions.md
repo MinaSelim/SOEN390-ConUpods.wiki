@@ -3,7 +3,16 @@ Merging should strictly be done only through Github.
 
 ### Resolving Conflicts
 Do not attempt to resolve conflicts strictly by merging a branch into another. 
+Resolving conflicts should be done manually using  a kDiff or DiffMerge. Attempt to resolve conflicts using these tools manually. 
+Manual resolutions of merge conflicts consist of comparing the current version with the version of the file containing the proposed changes. 
+Using GitKraken it is possible to see the differences between these two versions and simply select either:
+1. The individual lines that should be changed OR
+2.Select the entire file version that you would want, and commit it. 
 
+An image example is provided below:
+![conflict](https://user-images.githubusercontent.com/25334458/76580395-2d904600-64a6-11ea-9cd6-5a93cab9d509.png)
+
+If further help is required using the tool, use: https://blog.axosoft.com/merge-conflict-tool/
 ### Commit creation
 Commits should be made when progress has been made on a feature and/or some type of correction. Avoid Micro-commits
 
