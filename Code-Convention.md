@@ -8,7 +8,7 @@
 | Member variable | mCamelCase  | `mBigBuilding`|
 |Class names|TitleCase|`ClassName`|
 |Function Name|camelCase|`getDirection()`|
-|Statements |Space after the method, first bracket in the same line as the function name|![](https://i.ibb.co/HP1qkwX/Capture.png)|
+|Statements |* Space after the method* first bracket in the same line as the function name * Contents tabbed in|![](https://i.ibb.co/HP1qkwX/Capture.png)|
 ***
 # Note
 
