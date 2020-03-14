@@ -8,10 +8,9 @@
 | Member variable | mCamelCase  | `mBigBuilding`|
 |Class names|TitleCase|`ClassName`|
 |Function Name|camelCase|`getDirection()`|
-|Statements | Add a space after the method, first bracket in the same line as the function name and its contents tabbed in"|![](https://i.ibb.co/HP1qkwX/Capture.png)|
+|Statements | Add a space after the method, first bracket in the same line as the function name and its contents tabbed in|![](https://i.ibb.co/HP1qkwX/Capture.png)|
 ***
 # Note
 
 * Method names should be verbs or actions
-* Method size 
-* Anonymous fun
+* Use lambda functions instead of anonymous functions
