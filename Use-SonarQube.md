@@ -1,3 +1,5 @@
+Here are the steps to setup and use SonarQube: 
+
 1. Download sonarQube: https://www.sonarqube.org/downloads/ and extract the folder
 2. Make sure that your java version is the same as the one declared in conf/wrapper.conf
 3. Run the command StartSonar in folder bin\windows-x86-64
