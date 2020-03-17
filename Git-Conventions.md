@@ -1,3 +1,11 @@
+### Rule of Thumb
+
+* Commits should be atomic. In other words, it should be a completed unit of work that is functional (No half commits)
+* Every commit should be described in a clear concise way with its related issue number e.g.
+* *`Added new functionality to SomeCode() #23, #26`
+* Branch should be representative of features. In most cases, these are the user-stories.
+
+
 ### Merging
 Merging should strictly be done only through Github. 
 
