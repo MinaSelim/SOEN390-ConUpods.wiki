@@ -12,15 +12,13 @@ The keys to access the Key-value pairs for preferences are shown below, and thei
 
 Returning true would mean that the user has checked the box related to the keyword.
 
-* String.valueOf(R.id.metro)
-* String.valueOf(R.id.train)
-* String.valueOf(R.id.bus)
 * String.valueOf(R.id.concordiaShuttle)
 * String.valueOf(R.id.elevators)
 * String.valueOf(R.id.escalators)
 * String.valueOf(R.id.stairs)
 * String.valueOf(R.id.accessibilityInfo)  
 * String.valueOf(R.id.stepFreeTrips)  
+* String.valueOf(R.id.email)
 
 An example for read data is as follows:
 preferences.getBoolean(String.valueOf(R.id.stepFreeTrips), false)
