@@ -7,5 +7,5 @@ For features that do not contain User Interface, no need for implementation.
 
 3. Each feature must be reviewed by all relevant teammates on the Pull Request. See Review Process for more information on the review process.
 
-4. The feature must be approved by the P.O before being closed. Otherwise it is to remain in review. The team lead and the assignee of the issue must be present during the signing off.
+4. The issue can be closed if the developers are satisfied with its complete. However, this not indicative of an acceptance test pass. The user story must still be approve by the PO. The team lead and the assignee of the issue must be present during the signing off.
 
