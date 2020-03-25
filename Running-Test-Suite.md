@@ -1,6 +1,6 @@
 # Frequently encountered issues
 * Tests not running/app not starting -> Ensure phone is in USB debugging mode and run tests with debug button
-* Emulator gets stuck at turning device location on -> New APIs are not covered by my `Utility.turnOnDeviceLocation()` workaround, you will have to manually give it permission for now until I update the function. Works automatically on API 23 but not 29!
+* Emulator gets stuck at turning device location on -> Some APIs are not covered by my `Utility.turnOnDeviceLocation()` workaround, you will have to manually give it permission for now and let me know which API you are encountering the issue with if it still happens.
 
 # Runs one or all tests in a file
 **For creating and debugging a test**
