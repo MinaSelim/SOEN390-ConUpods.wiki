@@ -4,7 +4,8 @@
 * Every commit should be described in a clear concise way with its related issue number e.g.
 `Added new functionality to SomeCode() #23, #26`
 * Branches should be representative of features. In most cases, these are the user-stories.
- **Do NOT attempt to resolve merge conflicts by merging master into your own local branch. This will create unclear git history as well as create potential conflicts later down the line. **
+
+**Do NOT attempt to resolve merge conflicts by merging master into your own local branch. This will create unclear git history as well as create potential conflicts later down the line. **
 
 
 ### Merging
