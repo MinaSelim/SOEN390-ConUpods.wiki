@@ -4,6 +4,7 @@
 * Every commit should be described in a clear concise way with its related issue number e.g.
 `Added new functionality to SomeCode() #23, #26`
 * Branches should be representative of features. In most cases, these are the user-stories.
+* **Do NOT attempt to resolve merge conflicts by merging master into your own local branch. This will create unclear git history as well as create potential conflicts later down the line. **
 
 
 ### Merging
@@ -35,5 +36,4 @@ Make sure that before beginning all of this, you simply do a "git fetch all" in 
 
 Next, make sure you are on the branch that will have its base switched. Simply then right click  the commit on the branch that you are aiming to rebase onto and select rebase. If there are no conflicts, this will succeed, if not refer to the resolving conflicts section.
 
-### Don't Do's
-Do NOT attempt to resolve merge conflicts by merging master into your own local branch. This will create unclear git history as well as create potential conflicts later down the line. 
+
