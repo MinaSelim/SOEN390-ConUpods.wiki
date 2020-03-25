@@ -35,6 +35,6 @@ The merge-tools used are KDiff and Diffmerge
 The idea of rebasing is displayed above. This can be done on Gitkraken or any other git history tool. 
 Make sure that before beginning all of this, you simply do a "git fetch all" in order to make sure your local branches are up to date. 
 
-Next, make sure you are on the branch that will have its base switched. Simply then right click  the commit on the branch that you are aiming to rebase onto and select rebase. If there are no conflicts, this will succeed, if not refer to the resolving conflicts section.
+Next, make sure you are on the branch that will have its base switched. Simply then right click  the commit on the branch that you are aiming to rebase onto [origin master] and select rebase. If there are no conflicts, this will succeed, if not refer to the resolving conflicts section.
 
 
