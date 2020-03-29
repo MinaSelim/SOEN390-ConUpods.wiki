@@ -1,4 +1,4 @@
-## Make sure that the progress of the assigned feature is reflected in the ZenHub Kanban board 
+**Golden rule:** Make sure that the progress of the assigned feature is reflected in the ZenHub Kanban board.
 
 1. For each feature, the corresponding User Interface must be completed alongside the business logic (if any). 
 For features that do not contain User Interface, no need for implementation. 
