@@ -63,3 +63,12 @@ A block of code is considered a duplication when there are at least 10 successiv
 * **Duplicated blocks**: the number of duplicated blocks of code. 
 
 * **Duplicated files**: The number of files involved in duplications. 
+
+## False Positives
+
+**Description**:
+A false positive is a reported issue that does not actually exist in the application and thus does not need to be fixed. SonarQube. Such encountered false positive issues are:
+* Some methods not being static
+* Package naming conventions
+* Number of parents of a class
+*Duplicated literals instead of constants
